@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J's Crave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="#home" class="logo">🍔 J's Crave</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#recommended">Recommended</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#orders">Order List <span id="cartCount" class="badge">0</span></a></li>
+    </ul>
+    <div class="auth-area">
+      <span id="welcomeUser"></span>
+      <button id="signInBtn" class="btn">Sign In</button>
+      <button id="signOutBtn" class="btn btn-outline hidden">Sign Out</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <h1>J's Crave</h1>
+    <p>Burgers • Milk Tea • Iced Tea • Iced Coffee • Fries</p>
+    <a href="#menu" class="btn btn-big">Order Now</a>
+  </header>
+
+  <!-- RECOMMENDED -->
+  <section id="recommended" class="section">
+    <h2>⭐ J's Crave Recommends</h2>
+    <div id="recoGrid" class="grid"></div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+    <div id="menuContainer"></div>
+  </section>
+
+  <!-- ORDER LIST -->
+  <section id="orders" class="section">
+    <h2>🧾 Your Order List</h2>
+    <div class="order-box">
+      <div id="orderList"></div>
+      <h3>Total: <span id="orderTotal">₱0</span></h3>
+      <button id="placeOrderBtn" class="btn btn-big">Place Order</button>
+      <div id="orderStatus" class="order-status hidden"></div>
+    </div>
+  </section>
+
+  <footer>© 2026 J's Crave. All rights reserved.</footer>
+
+  <!-- SIGN IN / SIGN UP MODAL -->
+  <div id="authModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2 id="authTitle">Sign In</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <p id="authMsg" class="auth-msg"></p>
+      <button id="authSubmit" class="btn btn-big">Sign In</button>
+      <p class="switch">
+        <span id="switchText">No account yet?</span>
+        <a href="#" id="switchLink">Create one</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
